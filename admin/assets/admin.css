@@ -1,0 +1,131 @@
+body {
+  background: url('../assets/images/dg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Poppins', sans-serif;
+  cursor: none;
+}
+
+.wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: linear-gradient(180deg, #4CAF50, #2E7D32);
+  color: #fff;
+  flex-shrink: 0;
+  position: relative;
+}
+.sidebar h2 {
+  text-align: center;
+  padding: 20px 0;
+  font-weight: 600;
+}
+.sidebar a {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  padding: 12px 20px;
+  transition: background 0.3s;
+}
+.sidebar a:hover {
+  background: rgba(255,255,255,0.1);
+}
+.sidebar .logout {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+.topbar {
+  background: pink;
+  border-radius: 12px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Cards */
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #ffffff, #f3f4f6);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-body {
+  position: relative;
+  z-index: 1;
+}
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15),
+              0 20px 40px rgba(0, 0, 0, 0.1);
+}
+.card .display-4 i {
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+.card:hover .display-4 i {
+  transform: rotate(15deg) scale(1.2);
+  text-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+.card .btn-outline-primary:hover {
+  background-color: #007bff;
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(0,123,255,0.4);
+}
+.card .btn-outline-warning:hover {
+  background-color: #ffc107;
+  color: #000;
+  box-shadow: 0 4px 15px rgba(255,193,7,0.4);
+}
+.card .btn-outline-success:hover {
+  background-color: #28a745;
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(40,167,69,0.4);
+}
+
+/* custom cursor */
+#cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: rgba(255, 105, 180, 0.6);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+}
+
+/* falling flowers */
+.flower {
+  position: fixed;
+  font-size: 16px;
+  pointer-events: none;
+  animation: fall 1s linear forwards;
+  z-index: 9998;
+}
+@keyframes fall {
+  0% {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(40px) rotate(360deg) scale(0.5);
+  }
+}

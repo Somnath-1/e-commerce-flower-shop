@@ -1,0 +1,16 @@
+.product-image-bg {
+    background-image: url('../images/backgrounds/OIP.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 15px; /* Adjust this value for spacing */
+    border-radius: 10px; /* optional: rounded corners */
+}
+
+/* Ensure product image inside is responsive */
+.product-image-bg img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
